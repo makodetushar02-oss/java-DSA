@@ -15,7 +15,7 @@ public class firstTree {
         root.right = buildTree();
         return root;
     }
-    private static void printLDR(TreeNode root) {
+    static void printLDR(TreeNode root) {
         if(root == null) return;
         printLDR(root.left);
         System.out.print(root.data + " ");
