@@ -2,7 +2,7 @@ package BinaySearchTree;
 import Treee.TreeNode;
 public class BST {
     static TreeNode insert(TreeNode root, int ele){
-        if(root == null){
+        if(root == null){git
             return new TreeNode(ele);
         }
         if(ele < root.data){
